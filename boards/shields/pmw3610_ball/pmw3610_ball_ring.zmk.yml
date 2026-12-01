@@ -2,7 +2,7 @@ file_format: "1"
 id: pmw3610_ball_ring
 name: PMW3610 Ball with scroll ring
 type: shield
-url: https://github.com/raporapo/zmk-config
+url: https://github.com/m-maple/zmk-config
 requires:
   - seeed_xiao
 features:
